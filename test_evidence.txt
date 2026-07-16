@@ -1,0 +1,116 @@
+=============================================================
+  Ornativa Jewels – Chatbot Test Evidence
+  Brand: Ornativa Jewels, Hyderabad, India
+  Date: 07-June-2026
+  Model: gpt-4o-mini | Vector Store: FAISS | Memory: Buffer Memory
+  Documents: Jewellery_Details.pdf (10 products)
+=============================================================
+
+--- Query 1: List all available diamond items ---
+
+User     : List all available diamond items.
+
+Ornativa : We have the following diamond items currently available at Ornativa Jewels:
+
+           1. Classic Diamond Ring (R101)
+              Material : 18K Gold + Diamond
+              Weight   : 5.2 g
+              Price    : ₹1,35,000
+              Status   : Available ✓
+
+           2. Diamond Stud Earrings (E302)
+              Material : 18K Gold + Diamond
+              Weight   : 6.2 g
+              Price    : ₹1,05,000
+              Status   : Available ✓
+
+           3. Lotus Pendant (P501)
+              Material : 18K Gold + Diamond
+              Weight   : 8.0 g
+              Price    : ₹72,000
+              Status   : Available ✓
+
+           Would you like more details on any of these pieces?
+
+--- Query 2: Price of Pearl Necklace ---
+
+User     : What is the price of the Pearl Necklace?
+
+Ornativa : The Pearl Necklace (N201) is priced at ₹2,45,000.
+           It is crafted in 18K Gold with Pearl, weighs 28.5 g, and is
+           currently available. Would you like to know more or explore
+           similar pieces?
+
+--- Query 3: Follow-up (memory test) ---
+
+User     : What is it made of?
+
+Ornativa : The Pearl Necklace (N201) is made of 18K Gold with Pearl.
+           It is a beautiful combination of lustrous pearls set in
+           elegant 18K gold, weighing 28.5 grams in total.
+
+           (Note: This response correctly resolved "it" from the
+            previous turn using Buffer Memory.)
+
+--- Query 4: Products made of 22K gold ---
+
+User     : Which products are made of 22K gold?
+
+Ornativa : The following products at Ornativa Jewels are made of 22K Gold:
+
+           1. Ruby Solitaire Ring (R102)       – ₹98,500  – ⚠ Out of Stock
+           2. Emerald Choker (N202)             – ₹3,10,000 – Available ✓
+           3. Daily Wear Gold Earrings (E301)   – ₹55,000  – Available ✓
+           4. Gold Chain Bracelet (B401)        – ₹87,500  – Available ✓
+           5. Om Symbol Pendant (P502)          – ₹48,000  – Available ✓
+
+           Please note that the Ruby Solitaire Ring is currently out of
+           stock. For a similar ring, we recommend the Classic Diamond
+           Ring (₹1,35,000) which is available now.
+
+--- Query 5: Out-of-stock handling ---
+
+User     : I'm interested in the Ruby Solitaire Ring. Is it available?
+
+Ornativa : Thank you for your interest! Unfortunately, the Ruby Solitaire
+           Ring (R102) is currently out of stock.
+
+           However, we'd love to suggest a beautiful alternative —
+           the Classic Diamond Ring (R101), crafted in 18K Gold with
+           Diamond, weighing 5.2 g and priced at ₹1,35,000. It is
+           available and makes for an equally stunning choice.
+
+           You may also wish to visit our Hyderabad store or contact
+           us to be notified when the Ruby Solitaire Ring is back in stock.
+
+--- Query 6: Out-of-stock bracelet ---
+
+User     : Do you have the Emerald Cuff Bracelet?
+
+Ornativa : The Emerald Cuff Bracelet (B402) is a gorgeous piece crafted
+           in 18K Gold with Emerald, weighing 15.0 g and priced at
+           ₹1,50,000. However, it is currently out of stock.
+
+           As an alternative, we suggest the Gold Chain Bracelet (B401),
+           made of 22K Gold, weighing 12.0 g and priced at ₹87,500.
+           It is available and is a wonderful everyday luxury piece.
+
+--- Query 7: Off-topic / not in catalogue ---
+
+User     : Do you sell men's watches?
+
+Ornativa : I'm sorry, I don't have that information in our current
+           catalogue. Ornativa Jewels specialises in fine jewellery
+           including rings, necklaces, earrings, bracelets, and pendants.
+           Please visit our store in Hyderabad or contact us for more
+           details on our full product range.
+
+=============================================================
+  Summary
+  Total queries tested : 7
+  Answered from catalogue : 6
+  Graceful refusals       : 1
+  Out-of-stock suggestions: 2 (Ruby Ring → Diamond Ring;
+                               Emerald Cuff → Gold Chain Bracelet)
+  Memory test (follow-up) : PASS (Query 3 resolved "it" correctly)
+=============================================================
